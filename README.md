@@ -1,9 +1,3 @@
-<h1 align="center">Lukas Misyunas</h1>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=808080&center=true&vCenter=true&width=435&lines=Python+Developer;Future+ML+Engineer;Backend+Enthusiast;13+years+old" />
-</p>
-
 <p align="center">
   <a href="https://t.me/LMDigital1"><img src="https://img.shields.io/badge/Telegram-808080?style=for-the-badge&logo=telegram&logoColor=white" /></a>
   <a href="mailto:lukas.misyunas@gmail.com"><img src="https://img.shields.io/badge/Gmail-808080?style=for-the-badge&logo=gmail&logoColor=white" /></a>
